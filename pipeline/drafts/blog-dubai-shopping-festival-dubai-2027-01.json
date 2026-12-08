@@ -1,0 +1,36 @@
+{
+  "status": "draft",
+  "slug": "blog-dubai-shopping-festival-dubai-2027-01",
+  "category": "Tourism & Festivals",
+  "date": "January 2027",
+  "title": "Front-desk readiness for Dubai Shopping Festival in Dubai",
+  "description": "A practical operations checklist for hotels in Dubai ahead of Dubai Shopping Festival: pre-arrival data, self check-in, digital keys and guest messaging.",
+  "intro": "Dubai Shopping Festival brings international leisure and regional visitors to Dubai. Here is how hotel teams can keep arrivals calm while demand is high.",
+  "confirm": "CONFIRM official dates, venues and visitor expectations before publishing.",
+  "sections": [
+    {
+      "t": "Expect arrivals to bunch up",
+      "b": "Events like Dubai Shopping Festival tend to concentrate check-ins into a few hours. Look at last year's arrival times, then decide how many guests can complete registration before they reach the desk."
+    },
+    {
+      "t": "Move the paperwork before arrival",
+      "b": "Send an online pre-check-in link a few days ahead so guests can confirm details, upload ID and sign the registration card. The desk then handles exceptions, not forms."
+    },
+    {
+      "t": "Offer a second lane at the lobby",
+      "b": "A self check-in kiosk or a guest-phone flow gives a second lane for guests whose details are already complete, while staff stay free for welcome and special requests."
+    },
+    {
+      "t": "Let access follow the stay",
+      "b": "A passcode or app key that is issued when check-in completes and ends at checkout removes key hand-offs, which are the slowest part of a busy afternoon."
+    },
+    {
+      "t": "Answer the same questions once",
+      "b": "Guests in Dubai will ask about transport, nearby events and late check-out. An AI concierge fed with your own approved content can answer routine questions and route the rest to the right team."
+    },
+    {
+      "t": "Keep the PMS the source of truth",
+      "b": "Make sure check-in status flows back to your PMS so housekeeping and the front desk see the same picture."
+    }
+  ]
+}
