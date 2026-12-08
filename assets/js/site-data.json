@@ -1,240 +1,1336 @@
 {
-  "brand": {
-    "name": "Technovyn Innovations",
-    "legalEntity": "Cherryzenix Innovations Pvt. Ltd.",
-    "logo": "./assets/images/logo.svg",
-    "contactEmail": "sales@technovyninnovations.com",
-    "hours": "Mon - Sat: 9:30 AM - 6:30 PM IST",
-    "legalLine": "\u00a9 2026 Technovyn Innovations (Cherryzenix Innovations Pvt. Ltd.). All rights reserved.",
-    "puneMapUrl": "https://share.google/udNPSQUOAdXKFaHXZ"
-  },
-  "socials": {
-    "linkedin": "https://www.linkedin.com/company/technovyn-innovations/",
-    "instagram": "https://www.instagram.com/technovyn_innovations",
-    "twitter": "https://x.com/OpenWeaverInc",
-    "facebook": "https://www.facebook.com/OpenWeaver/"
-  },
-  "hero": {
-    "badge": "Next-Gen Hospitality & Smart Check-In",
-    "title": "Elevate Guest Arrivals with Intelligent Hospitality Tech",
-    "subtitle": "From contactless check-in and passport/ID scanning to cloud PMS and self-service kiosks\u2014engineered for speed, security, and unforgettable guest journeys.",
-    "primaryCta": {
-      "label": "Book a Live Demo",
-      "href": "./contact.html?type=demo"
-    },
-    "secondaryCta": {
-      "label": "Explore Products",
-      "href": "./products.html"
-    },
-    "floatingImage": {
-      "src": "./assets/images/hero-hospitality.svg",
-      "alt": "Technovyn Innovations Smart Hospitality Kiosk & Guest Experience"
-    }
-  },
-  "products": [
-    {
-      "id": "zyniq",
-      "name": "Zyniq",
-      "category": "Paperless Onboarding & Digital Registration",
-      "summary": "Fast digital guest registration and ID capture before or upon arrival with zero front-desk bottlenecks.",
-      "image": "./assets/images/product-zyniq.svg"
-    },
-    {
-      "id": "scan-inn",
-      "name": "Scan-Inn",
-      "category": "Smart Pre-Check-In & Document Verification",
-      "summary": "Seamless pre-arrival check-in flows and rapid document scanning with online/offline resilience.",
-      "image": "./assets/images/product-scan-inn.svg"
-    },
-    {
-      "id": "staflo",
-      "name": "Staflo",
-      "category": "Contactless Check-In & Swift Stay",
-      "summary": "Streamlined arrival and check-out workflows built for busy hotels and resorts.",
-      "image": "./assets/images/product-staflo.svg"
-    },
-    {
-      "id": "staymate-kiosk",
-      "name": "StayMate Kiosk",
-      "category": "Self-Service Hospitality Kiosk",
-      "summary": "Interactive lobby self-check-in and key issuance designed for modern hospitality spaces.",
-      "image": "./assets/images/product-staymate.svg"
-    },
-    {
-      "id": "optracker",
-      "name": "OpTracker",
-      "category": "Real-Time Operations & Task Tracking",
-      "summary": "Coordinate front desk, housekeeping, and maintenance teams with real-time operational visibility.",
-      "image": "./assets/images/product-optracker.svg"
-    },
-    {
-      "id": "passport-scanner",
-      "name": "Passport & ID Scanner",
-      "category": "Optical Identity & Document Capture",
-      "summary": "High-speed passport and ID scanning integrated smoothly with property management workflows.",
-      "image": "./assets/images/product-scanner.svg"
-    },
-    {
-      "id": "digital-lock",
-      "name": "Digital Lock Access",
-      "category": "Smart Room Key & Access Control",
-      "summary": "Secure room access and key provisioning synced with check-in status.",
-      "image": "./assets/images/product-lock.svg"
-    },
-    {
-      "id": "cloud-pms",
-      "name": "Cloud Hotel Management & Booking Engine",
-      "category": "PMS, Channel & Reservation Suite",
-      "summary": "Cloud-based hotel management software, booking engine, and PMS integrations for single and multi-property groups.",
-      "image": "./assets/images/product-pms.svg"
-    }
+ "brand": {
+  "name": "Technovyn Innovations",
+  "short": "technovyn",
+  "suffix": "innovations",
+  "tagline": "Technology that makes hospitality smarter.",
+  "siteUrl": "https://technovyn.netlify.app",
+  "logo": "./assets/images/logo-full.png",
+  "ogImage": "./assets/images/og-image.png",
+  "legalName": "Cherryzenix Innovations Pvt. Ltd.",
+  "copyright": "© 2026 Technovyn Innovations. All rights reserved.",
+  "operatedBy": "Technovyn Innovations is a brand operated by Cherryzenix Innovations Pvt. Ltd.",
+  "logoAlt": "Technovyn Innovations logo",
+  "defaultTheme": "dark",
+  "_logoNote": "brand.logo = full logo for Bright mode, brand.logoDark = light-text variant for Dark mode. Replace both with higher-resolution files when available.",
+  "logoDark": "./assets/images/logo-full-dark.png",
+  "logoMark": "./assets/images/logo-mark.png"
+ },
+ "contact": {
+  "email": "sales@technovyninnovations.com",
+  "phone": "+919011607017",
+  "phoneDisplay": "+91 90116 07017",
+  "whatsapp": "+919011607017",
+  "whatsappMessage": "Hello Technovyn Innovations, I'd like to know more about your hospitality technology.",
+  "address": "",
+  "workingHours": "Mon – Sat 8.00 – 18.00",
+  "supportHours": "Mon – Sat 8.00 – 18.00",
+  "supportNote": "Write to us and the team will follow up during working hours.",
+  "formEndpointNote": "On Netlify the form is captured automatically (Forms tab). Elsewhere, point the form at your own endpoint.",
+  "locations": [
+   {
+    "city": "Pune",
+    "country": "India",
+    "label": "Pune, India",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "placeUrl": "https://share.google/udNPSQUOAdXKFaHXZ",
+    "embedUrl": "",
+    "mapQuery": "Technovyn Innovations, Pune, India",
+    "addressFallback": "Office address shared on request"
+   },
+   {
+    "city": "Dubai",
+    "country": "UAE",
+    "label": "Dubai, UAE",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "placeUrl": "",
+    "embedUrl": "",
+    "mapQuery": "Technovyn Innovations, Dubai, UAE",
+    "addressFallback": "Office address shared on request"
+   },
+   {
+    "city": "Riyadh",
+    "country": "Saudi Arabia",
+    "label": "Riyadh, Saudi Arabia",
+    "address": "",
+    "lat": null,
+    "lng": null,
+    "placeUrl": "",
+    "embedUrl": "",
+    "mapQuery": "Technovyn Innovations, Riyadh, Saudi Arabia",
+    "addressFallback": "Office address shared on request"
+   }
   ],
-  "reviews": [
-    {
-      "author": "Rajesh Kumar",
-      "quote": "Technovyn's platforms simplified our registration & check-in, boosting guest satisfaction wonderfully."
-    },
-    {
-      "author": "Anjali Sharma",
-      "quote": "Reliable document management with Scan-Inn helped us reduce paperwork hassle effectively."
-    },
-    {
-      "author": "Vikram Sethi",
-      "quote": "Staflo's contactless check-in enhanced safety and speed in our busy resort."
-    },
-    {
-      "author": "Pooja Mehta",
-      "quote": "API support from Technovyn ensured smooth integration with our existing PMS system."
-    },
-    {
-      "author": "Rohan Mehta",
-      "quote": "Excellent 24/7 help; quick resolutions kept our operations running flawlessly."
-    },
-    {
-      "author": "Ramya Sri",
-      "quote": "Custom software development matched our unique workflows, improving overall efficiency."
-    }
+  "social": [
+   {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/technovyn_innovations/"
+   },
+   {
+    "name": "Facebook",
+    "url": "https://www.facebook.com/OpenWeaver/"
+   },
+   {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/@technovyninnovations"
+   },
+   {
+    "name": "X",
+    "url": "https://x.com/OpenWeaverInc"
+   },
+   {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/company/technovyn-innovations/"
+   }
   ],
-  "pages": [
-    {
-      "slug": "index.html",
-      "title": "Technovyn Innovations | Smart Hospitality & Check-In Solutions",
-      "nav": "Home",
-      "section": "home"
-    },
-    {
-      "slug": "products.html",
-      "title": "Products | Technovyn Innovations",
-      "nav": "Products",
-      "section": "products"
-    },
-    {
-      "slug": "services.html",
-      "title": "Services | Technovyn Innovations",
-      "nav": "Services",
-      "section": "services"
-    },
-    {
-      "slug": "reviews.html",
-      "title": "Reviews | Technovyn Innovations",
-      "nav": "Reviews",
-      "section": "reviews"
-    },
-    {
-      "slug": "blogs.html",
-      "title": "Blogs | Technovyn Innovations",
-      "nav": "Blogs",
-      "section": "blogs"
-    },
-    {
-      "slug": "careers.html",
-      "title": "Careers | Technovyn Innovations",
-      "nav": "Careers",
-      "section": "careers"
-    },
-    {
-      "slug": "contact.html",
-      "title": "Contact & Feedback | Technovyn Innovations",
-      "nav": "Contact",
-      "section": "contact"
-    },
-    {
-      "slug": "about.html",
-      "title": "About Us | Technovyn Innovations",
-      "nav": "About",
-      "section": "about"
-    },
-    {
-      "slug": "cloud-solutions.html",
-      "title": "Hospitality Cloud Solutions | Technovyn Innovations",
-      "nav": "Cloud",
-      "section": "cloud"
-    },
-    {
-      "slug": "pms-integration.html",
-      "title": "PMS Integration | Technovyn Innovations",
-      "nav": "PMS Sync",
-      "section": "pms"
-    },
-    {
-      "slug": "booking-engine.html",
-      "title": "Booking Engine & Reservation Software | Technovyn Innovations",
-      "nav": "Booking Engine",
-      "section": "booking"
-    },
-    {
-      "slug": "passport-scanner.html",
-      "title": "Passport & ID Scanning | Technovyn Innovations",
-      "nav": "ID Scanner",
-      "section": "scanner"
-    },
-    {
-      "slug": "contactless-checkin.html",
-      "title": "Contactless Check-In | Technovyn Innovations",
-      "nav": "Check-In",
-      "section": "checkin"
-    },
-    {
-      "slug": "self-service-kiosk.html",
-      "title": "Self-Service Kiosks | Technovyn Innovations",
-      "nav": "Kiosks",
-      "section": "kiosk"
-    },
-    {
-      "slug": "digital-room-key.html",
-      "title": "Digital Room Keys & Locks | Technovyn Innovations",
-      "nav": "Smart Locks",
-      "section": "locks"
-    },
-    {
-      "slug": "operations-tracker.html",
-      "title": "Operations & Housekeeping Tracker | Technovyn Innovations",
-      "nav": "OpTracker",
-      "section": "optracker"
-    },
-    {
-      "slug": "case-studies.html",
-      "title": "Case Studies & Client Stories | Technovyn Innovations",
-      "nav": "Case Studies",
-      "section": "cases"
-    },
-    {
-      "slug": "privacy-policy.html",
-      "title": "Privacy Policy | Technovyn Innovations",
-      "nav": "Privacy",
-      "section": "legal"
-    },
-    {
-      "slug": "terms-of-service.html",
-      "title": "Terms of Service | Technovyn Innovations",
-      "nav": "Terms",
-      "section": "legal"
-    },
-    {
-      "slug": "404.html",
-      "title": "Page Not Found | Technovyn Innovations",
-      "nav": "404",
-      "section": "404"
-    }
+  "floatingButtons": [
+   {
+    "type": "whatsapp",
+    "label": "Chat on WhatsApp",
+    "enabled": true
+   },
+   {
+    "type": "call",
+    "label": "Call us",
+    "enabled": true
+   }
+  ],
+  "_mapNote": "Per office: paste placeUrl (a Google Maps 'Share > Copy link' URL for the exact pin) and/or address and/or lat+lng. Priority: placeUrl > lat/lng > address > mapQuery.",
+  "demoCta": {
+   "label": "Book a Live Demo",
+   "short": "Book a Demo",
+   "href": "./contact.html?type=demo"
+  },
+  "_socialNote": "LinkedIn and Facebook confirmed by the owner. Instagram, YouTube and X are best guesses: verify or remove them."
+ },
+ "flags": {
+  "showDraftNotes": false,
+  "draftNoteText": "Draft copy: confirm details with the Technovyn product team before public launch.",
+  "showTopBar": true
+ },
+ "nav": [
+  {
+   "label": "Home",
+   "page": "index"
+  },
+  {
+   "label": "Careers",
+   "page": "careers"
+  },
+  {
+   "label": "Reviews",
+   "page": "reviews"
+  },
+  {
+   "label": "Services",
+   "pages": [
+    "solutions",
+    "integrations",
+    "security",
+    "deployment",
+    "roi-calculator",
+    "pricing",
+    "case-studies"
+   ]
+  },
+  {
+   "label": "Products",
+   "pages": [
+    "kiosks",
+    "ocr-verification",
+    "smart-locks",
+    "pms-sync",
+    "ai-concierge",
+    "multi-property"
+   ]
+  },
+  {
+   "label": "Blogs",
+   "page": "blog"
+  },
+  {
+   "label": "More",
+   "pages": [
+    "about",
+    "faq",
+    "contact",
+    "privacy-policy"
+   ]
+  }
+ ],
+ "footer": {
+  "columns": [
+   {
+    "heading": "Products",
+    "pages": [
+     "kiosks",
+     "ocr-verification",
+     "smart-locks",
+     "pms-sync",
+     "ai-concierge",
+     "multi-property"
+    ]
+   },
+   {
+    "heading": "Services",
+    "pages": [
+     "solutions",
+     "integrations",
+     "security",
+     "deployment",
+     "roi-calculator",
+     "pricing"
+    ]
+   },
+   {
+    "heading": "Company",
+    "pages": [
+     "about",
+     "careers",
+     "blog",
+     "faq",
+     "case-studies",
+     "contact"
+    ]
+   }
+  ],
+  "legal": [
+   "privacy-policy"
   ]
+ },
+ "widgets": {
+  "roi": {
+   "currencies": [
+    "₹",
+    "$",
+    "€",
+    "£"
+   ],
+   "defaults": {
+    "rooms": 60,
+    "occupancy": 70,
+    "avgStay": 2,
+    "manualMinutes": 10,
+    "assistedMinutes": 4,
+    "hourlyCost": 200,
+    "monthlyCost": 0,
+    "currency": "₹"
+   },
+   "disclaimer": "Illustrative estimate. Every input is an assumption you control, not a Technovyn guarantee or a quote."
+  },
+  "checkin": {
+   "disclaimer": "Simulated demo with sample data. No real ID is read and no real key is issued."
+  },
+  "concierge": {
+   "disclaimer": "Scripted preview. The production AI Concierge is configured per property and answers from your own content.",
+   "welcome": "Hello! I’m a preview of the Technovyn AI Concierge. Ask me something a guest might ask.",
+   "chips": [
+    "What time is check-out?",
+    "Where can I eat nearby?",
+    "Can I get extra towels?",
+    "How do I use my digital key?"
+   ],
+   "fallback": "I don’t have that in this preview. In a live deployment I would answer from your property content or hand the chat to a team member.",
+   "qa": [
+    {
+     "k": [
+      "check-out",
+      "checkout",
+      "check out",
+      "late"
+     ],
+     "a": "Sample answer: check-out is at 11:00 AM. Late check-out can be requested here and routed to the front desk for approval."
+    },
+    {
+     "k": [
+      "eat",
+      "food",
+      "restaurant",
+      "dinner",
+      "breakfast",
+      "cafe"
+     ],
+     "a": "Sample answer: breakfast is served in the lobby café. For dinner I can suggest three nearby places based on your preferences."
+    },
+    {
+     "k": [
+      "towel",
+      "housekeeping",
+      "clean",
+      "pillow",
+      "amenit"
+     ],
+     "a": "Sample answer: I’ve noted extra towels for your room and sent the request to housekeeping. You’ll get an update here."
+    },
+    {
+     "k": [
+      "key",
+      "lock",
+      "door",
+      "room access",
+      "code"
+     ],
+     "a": "Sample answer: open the link in your check-in message and tap Unlock near the door. If it doesn’t respond, I can notify the front desk."
+    },
+    {
+     "k": [
+      "wifi",
+      "wi-fi",
+      "internet",
+      "password"
+     ],
+     "a": "Sample answer: the Wi-Fi name and password are shown in your digital check-in confirmation."
+    },
+    {
+     "k": [
+      "human",
+      "staff",
+      "person",
+      "agent",
+      "help"
+     ],
+     "a": "Sample answer: connecting you with a team member now. The chat history travels with you so you don’t need to repeat yourself."
+    }
+   ]
+  }
+ },
+ "pages": {
+  "index": {
+   "label": "Home",
+   "title": "Hospitality technology, thoughtfully connected",
+   "description": "Technovyn Innovations builds smart check-in, digital keys, PMS sync and AI concierge tools for hotels and hospitality operators.",
+   "heroTitle": "Make every<br>moment <span>work better.</span>",
+   "heroLede": "Technology that makes hospitality smarter. Self check-in, smart locks, PMS sync and an AI concierge, designed around the people behind every stay.",
+   "eyebrow": "Hospitality technology, thoughtfully connected",
+   "cards": [
+    "kiosks",
+    "smart-locks",
+    "pms-sync",
+    "ai-concierge",
+    "ocr-verification",
+    "multi-property"
+   ],
+   "cardsHeading": "One connected guest journey.",
+   "cardsEyebrow": "The platform",
+   "values": [
+    {
+     "t": "People at the centre",
+     "b": "Technology designed around the realities of hospitality work."
+    },
+    {
+     "t": "Clarity in the details",
+     "b": "Thoughtful digital tools that make daily moments easier to navigate."
+    },
+    {
+     "t": "Built for a changing industry",
+     "b": "A connected outlook for teams, guests and operations."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/PassportscannerHOMEPage.webp",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/PassportscannerHOMEPage.webp",
+    "fallback": "./assets/images/products/ocr.svg",
+    "alt": "Technovyn passport scanner"
+   },
+   "journey": {
+    "eyebrow": "The guest journey",
+    "heading": "From booking to checkout, nothing waits at the desk.",
+    "steps": [
+     {
+      "t": "Pre-arrival",
+      "b": "Guests complete forms, upload ID and confirm details from a link before they travel.",
+      "href": "ocr-verification"
+     },
+     {
+      "t": "Arrival",
+      "b": "A lobby kiosk or the guest’s own phone verifies the ID and finishes registration.",
+      "href": "kiosks"
+     },
+     {
+      "t": "Room access",
+      "b": "A passcode or app key is issued when check-in completes and ends with the stay.",
+      "href": "smart-locks"
+     },
+     {
+      "t": "During the stay",
+      "b": "An AI concierge answers routine questions and routes requests to the right team.",
+      "href": "ai-concierge"
+     },
+     {
+      "t": "Back office",
+      "b": "Reservations and status stay in step with your PMS, across every property.",
+      "href": "pms-sync"
+     }
+    ]
+   },
+   "heroImage": {
+    "src": "./assets/images/site/hero.png",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/ChatGPT_Image_Jul_31%2C_2026%2C_12_31_59_PM.png",
+    "fallback": "./assets/images/products/kiosks.svg",
+    "alt": "Technovyn hospitality technology: smart check-in for modern hotels"
+   },
+   "heroChips": [
+    {
+     "t": "Made for hospitality",
+     "b": "People first. Technology with purpose."
+    },
+    {
+     "t": "One considered experience",
+     "b": "From the team to the guest."
+    }
+   ]
+  },
+  "about": {
+   "label": "About",
+   "title": "About Technovyn",
+   "description": "Learn about Technovyn Innovations, a hospitality technology solutions company.",
+   "eyebrow": "The company",
+   "heading": "Technology that makes hospitality smarter.",
+   "intro": "Technovyn Innovations is a Hospitality Technology Solutions Company. We focus on technology shaped around the people, guest experiences and operations that make hospitality work.",
+   "points": [
+    {
+     "t": "A hospitality-first perspective",
+     "b": "Hospitality is personal, even when the work behind it is complex. Our perspective starts with understanding the context in which people welcome, serve and support guests."
+    },
+    {
+     "t": "Focused tools, not a pile of features",
+     "b": "Check-in, access, PMS connectivity and guest messaging are treated as one journey, so teams are not left stitching separate systems together."
+    },
+    {
+     "t": "Scoped with each property",
+     "b": "Product scope, integrations and availability are agreed with each property after a conversation about how it runs."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/2149963942.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/2149963942.jpg",
+    "fallback": "./assets/images/products/solutions.svg",
+    "alt": "The Technovyn team and hospitality focus"
+   }
+  },
+  "solutions": {
+   "label": "Solutions",
+   "title": "Hospitality solutions",
+   "description": "Explore Technovyn solutions for guest check-in, access, PMS connectivity and operations.",
+   "eyebrow": "Solutions",
+   "heading": "Start with the operational question.",
+   "intro": "Hospitality technology should respond to the work a property needs to do. Pick the question closest to yours.",
+   "points": [
+    {
+     "t": "How do guests arrive?",
+     "b": "Self check-in at a kiosk or on a phone, with ID capture and digital keys.",
+     "href": "kiosks"
+    },
+    {
+     "t": "How do guests get into rooms?",
+     "b": "Time-limited digital access through TTLock / Sciener smart locks.",
+     "href": "smart-locks"
+    },
+    {
+     "t": "How does data stay accurate?",
+     "b": "Two-way PMS sync so reservations and room status match.",
+     "href": "pms-sync"
+    },
+    {
+     "t": "How do we answer guests faster?",
+     "b": "An AI concierge for routine questions, with staff handover.",
+     "href": "ai-concierge"
+    },
+    {
+     "t": "How do we run many properties?",
+     "b": "Portfolio views with per-property settings.",
+     "href": "multi-property"
+    },
+    {
+     "t": "What would it save us?",
+     "b": "Estimate time and labour value with your own numbers.",
+     "href": "roi-calculator"
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/ChatGPT_Image_Aug_18_2026_09_24_36_PM.webp",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/ChatGPT_Image_Aug_18%2C_2026%2C_09_24_36_PM.webp",
+    "fallback": "./assets/images/products/solutions.svg",
+    "alt": "Technovyn hospitality solutions overview"
+   }
+  },
+  "kiosks": {
+   "label": "Kiosks",
+   "title": "Self check-in kiosks",
+   "description": "Self check-in kiosks for hotels: guided arrival, ID capture and digital key issue, with staff handling exceptions.",
+   "eyebrow": "Platform · Kiosks",
+   "heading": "A front desk that never has a queue.",
+   "intro": "Guests check themselves in at a lobby kiosk or on their own phone, while staff focus on welcome and exceptions.",
+   "mockup": "kiosk",
+   "points": [
+    {
+     "t": "Guided self check-in",
+     "b": "Guests find their booking, confirm details, capture ID and receive access in one clear flow."
+    },
+    {
+     "t": "Lobby kiosk or guest phone",
+     "b": "The same journey runs on a lobby kiosk or on the guest's own phone ahead of arrival."
+    },
+    {
+     "t": "Staff handle the exceptions",
+     "b": "Name mismatches, payment questions and special requests route to a team member, so the desk focuses on welcome."
+    },
+    {
+     "t": "Branded and multilingual",
+     "b": "Screens carry your property identity. Languages and hardware options are scoped with you during a proof of concept."
+    }
+   ],
+   "widget": "checkin",
+   "widgetHeading": "Try the guest check-in flow",
+   "widgetIntro": "Walk through a simulated arrival: find booking, scan ID, confirm, get a digital key.",
+   "image": {
+    "src": "./assets/images/site/image3.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/image3.jpg",
+    "fallback": "./assets/images/products/kiosks.svg",
+    "alt": "StayMate self check-in kiosk in a hotel lobby"
+   }
+  },
+  "smart-locks": {
+   "label": "Smart Locks",
+   "title": "Smart locks (TTLock / Sciener)",
+   "description": "TTLock / Sciener smart lock integration for hotels: time-limited digital keys and passcodes issued at check-in.",
+   "eyebrow": "Platform · Smart locks",
+   "heading": "Digital keys, issued at check-in.",
+   "intro": "Technovyn connects check-in to TTLock / Sciener smart locks so a guest’s access is created when they arrive and removed when they leave.",
+   "mockup": "lock",
+   "points": [
+    {
+     "t": "Access that follows the stay",
+     "b": "Digital access is created for the booked dates and ends automatically at check-out."
+    },
+    {
+     "t": "Passcodes or app keys",
+     "b": "Time-limited passcodes or app-based keys, depending on the TTLock / Sciener lock model and gateway setup."
+    },
+    {
+     "t": "Access visibility",
+     "b": "Where the lock model reports it, teams can review lock activity from one place."
+    },
+    {
+     "t": "Hardware validated first",
+     "b": "Lock models, gateways and connectivity are validated in a proof of concept before wider rollout."
+    }
+   ],
+   "steps": [
+    "Guest completes check-in",
+    "Technovyn requests access from the lock platform",
+    "Guest receives a code or key",
+    "Access ends automatically at check-out"
+   ],
+   "image": {
+    "src": "./assets/images/site/Smart_Lock_in_a_Luxury_Hotel_Room.webp",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/Smart_Lock_in_a_Luxury_Hotel_Room.webp",
+    "fallback": "./assets/images/products/locks.svg",
+    "alt": "Modern smart electronic lock on a hotel room door"
+   }
+  },
+  "pms-sync": {
+   "label": "PMS Sync",
+   "title": "PMS sync",
+   "description": "Two-way PMS sync for hotels: reservations in, check-in and room status back, with less manual re-entry.",
+   "eyebrow": "Platform · PMS Sync",
+   "heading": "One source of truth for every stay.",
+   "intro": "Reservations flow in and check-in status flows back, so the front desk never re-keys data.",
+   "mockup": "sync",
+   "points": [
+    {
+     "t": "Reservations in",
+     "b": "Bookings, stay dates and room assignments are read from your property management system."
+    },
+    {
+     "t": "Status back to the PMS",
+     "b": "Check-in completion and room status are written back, where the PMS exposes it."
+    },
+    {
+     "t": "Less double entry",
+     "b": "Kiosks, access systems and the front desk work from the same booking data."
+    },
+    {
+     "t": "Scoped to your PMS",
+     "b": "Integration method and field mapping are agreed per property. Tell us which PMS you use on the contact form."
+    }
+   ],
+   "steps": [
+    "Connect to your PMS",
+    "Map rooms and rate plans",
+    "Test with sample bookings",
+    "Go live"
+   ],
+   "image": {
+    "src": "./assets/images/site/scanInn1.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/scanInn1.jpg",
+    "fallback": "./assets/images/products/sync.svg",
+    "alt": "Guest details syncing from pre check-in to the hotel PMS"
+   }
+  },
+  "ai-concierge": {
+   "label": "AI Concierge",
+   "title": "AI Concierge",
+   "description": "An AI guest concierge for hotels: answers routine questions from your approved content and hands over to staff.",
+   "eyebrow": "Platform · AI Concierge",
+   "heading": "Answers guests at 2 a.m., hands off at 2 p.m.",
+   "intro": "The AI Concierge handles routine guest questions and requests, and passes anything sensitive or complex to your team.",
+   "mockup": "chat",
+   "points": [
+    {
+     "t": "Routine questions, answered",
+     "b": "Check-out times, Wi-Fi, amenities and local suggestions, drawn from content your team approves."
+    },
+    {
+     "t": "Requests routed to the right team",
+     "b": "Towels, late check-out and maintenance requests are passed to housekeeping, front desk or engineering."
+    },
+    {
+     "t": "Human handover",
+     "b": "Guests can reach a team member at any point and the conversation travels with them."
+    },
+    {
+     "t": "Your content, your tone",
+     "b": "Answers and languages are configured and tested with your team before guests see them."
+    }
+   ],
+   "widget": "concierge",
+   "widgetHeading": "Preview the concierge",
+   "widgetIntro": "Tap a question or type your own. This preview uses scripted sample answers.",
+   "image": {
+    "src": "./assets/images/site/Staflo2.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/Staflo2.jpg",
+    "fallback": "./assets/images/products/concierge.svg",
+    "alt": "Guest and staff mobile experience on a phone"
+   }
+  },
+  "roi-calculator": {
+   "label": "ROI Calculator",
+   "title": "ROI calculator",
+   "description": "Estimate time and labour savings from guest check-in automation using your own assumptions.",
+   "eyebrow": "Tools · ROI",
+   "heading": "Estimate the value with your own numbers.",
+   "intro": "Change the inputs to match your property. Results update instantly and nothing is sent anywhere.",
+   "points": [
+    {
+     "t": "You set the assumptions",
+     "b": "Minutes per check-in, staff cost and volume are yours to edit."
+    },
+    {
+     "t": "Illustrative only",
+     "b": "This is a planning aid. A real estimate comes from a review of your operation."
+    }
+   ],
+   "widget": "roi",
+   "widgetHeading": "Check-in time and labour estimator",
+   "widgetIntro": "Starting values are sensible defaults for a mid-size hotel. Replace them with your own figures.",
+   "image": {
+    "src": "./assets/images/site/OpTracker2.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/OpTracker2.jpg",
+    "fallback": "./assets/images/products/multi.svg",
+    "alt": "Task and staffing efficiency view"
+   }
+  },
+  "ocr-verification": {
+   "label": "OCR Verification",
+   "title": "OCR ID verification",
+   "description": "OCR ID verification for hotels: capture passports and IDs, extract fields and review them before check-in.",
+   "eyebrow": "Platform · OCR",
+   "heading": "Read the document, not retype it.",
+   "intro": "Guests capture a passport or ID, and the details are extracted for review, so staff check rather than type.",
+   "mockup": "id",
+   "points": [
+    {
+     "t": "Document capture",
+     "b": "Guests photograph or scan a passport or ID. Document types are scoped per deployment."
+    },
+    {
+     "t": "Fields pre-filled",
+     "b": "Name, document number, dates and nationality are extracted for the guest or staff to confirm."
+    },
+    {
+     "t": "Human review when unsure",
+     "b": "Low-confidence reads are flagged so a team member can check before check-in completes."
+    },
+    {
+     "t": "Data handling agreed with you",
+     "b": "Retention, storage region and local guest-registration rules differ by country. We configure these with your legal and privacy owners."
+    }
+   ],
+   "widget": "checkin",
+   "widgetHeading": "See the scan step in action",
+   "widgetIntro": "The simulated flow below includes a sample ID scan and field extraction.",
+   "image": {
+    "src": "./assets/images/site/Lucid_Origin_Hyperrealistic_11_image_of_a_modern_passport_and__2.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/Lucid_Origin_Hyperrealistic_11_image_of_a_modern_passport_and__2.jpg",
+    "fallback": "./assets/images/products/ocr.svg",
+    "alt": "Passport placed on a Technovyn ID scanner"
+   }
+  },
+  "multi-property": {
+   "label": "Multi-Property",
+   "title": "Multi-property management",
+   "description": "Multi-property management for hotel groups: shared templates, portfolio visibility and per-property settings.",
+   "eyebrow": "Platform · Multi-property",
+   "heading": "Many properties. One consistent guest journey.",
+   "intro": "Hotel groups can share templates and standards while each property keeps its own settings.",
+   "mockup": "grid",
+   "points": [
+    {
+     "t": "Portfolio view",
+     "b": "See check-in and system status across properties in one place."
+    },
+    {
+     "t": "Shared templates",
+     "b": "Reuse check-in flows and guest messages across the group, then adjust locally."
+    },
+    {
+     "t": "Role-based access",
+     "b": "Group and property teams see what they need. Roles are set up with you during onboarding."
+    },
+    {
+     "t": "Pilot, then scale",
+     "b": "Prove the flow at one property, then extend to the rest of the group in phases."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/OpTracker1.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/OpTracker1.jpg",
+    "fallback": "./assets/images/products/multi.svg",
+    "alt": "Operations dashboard across rooms and tasks"
+   }
+  },
+  "integrations": {
+   "label": "Integrations",
+   "title": "Integrations",
+   "description": "PMS, smart lock, kiosk, ID scanning and messaging integration areas for Technovyn.",
+   "eyebrow": "Solutions · Integrations",
+   "heading": "Works with the systems you already run.",
+   "intro": "Technovyn connects to the systems around the guest journey. Integration scope is agreed per property during discovery.",
+   "table": {
+    "head": [
+     "Area",
+     "What connects",
+     "How we scope it"
+    ],
+    "rows": [
+     [
+      "Property management (PMS)",
+      "Reservations, guests, room status",
+      "Agreed per PMS"
+     ],
+     [
+      "Smart locks",
+      "TTLock / Sciener digital keys and codes",
+      "Validated per lock model"
+     ],
+     [
+      "Kiosk hardware",
+      "Lobby kiosks and tablets",
+      "Validated per device"
+     ],
+     [
+      "ID scanning",
+      "Passport and ID capture",
+      "Scoped per deployment"
+     ],
+     [
+      "Messaging",
+      "Guest notifications and chat",
+      "Channels chosen with you"
+     ]
+    ]
+   },
+   "points": [
+    {
+     "t": "Tell us your stack",
+     "b": "Share your PMS and lock vendor on the contact form and we will confirm the integration path."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/ChatGPT_Image_Aug_18_2026_09_28_55_PM.webp",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/ChatGPT_Image_Aug_18%2C_2026%2C_09_28_55_PM.webp",
+    "fallback": "./assets/images/products/sync.svg",
+    "alt": "Technovyn integrations with hotel systems"
+   }
+  },
+  "security": {
+   "label": "Security",
+   "title": "Security and data handling",
+   "description": "How Technovyn approaches security and data handling for hotel guest and ID data.",
+   "eyebrow": "Solutions · Security",
+   "heading": "Security questions, answered up front.",
+   "intro": "Guest identity data is sensitive. These are the areas we work through with every property during a security review.",
+   "points": [
+    {
+     "t": "Access control",
+     "b": "Role-based access decides who on your team can view guest data."
+    },
+    {
+     "t": "Data in transit and at rest",
+     "b": "Protection of guest and ID data is documented and shared during a security review."
+    },
+    {
+     "t": "Retention and deletion",
+     "b": "How long ID data is kept, and how it is removed, is configured with your legal and privacy owners."
+    },
+    {
+     "t": "Audit trail",
+     "b": "Key actions are logged so your team can review who did what."
+    },
+    {
+     "t": "Assurance and standards",
+     "b": "We discuss your requirements, such as local data-residency and guest-registration rules, openly and in writing during discovery."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/Lucid_Origin_Hyperrealistic_11_image_of_a_modern_passport_and__0.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/Lucid_Origin_Hyperrealistic_11_image_of_a_modern_passport_and__0.jpg",
+    "fallback": "./assets/images/products/ocr.svg",
+    "alt": "Secure document reading with MRZ and OCR"
+   }
+  },
+  "deployment": {
+   "label": "Deployment",
+   "title": "Deployment",
+   "description": "How a Technovyn rollout works, from discovery to go-live.",
+   "eyebrow": "Solutions · Deployment",
+   "heading": "From first call to first check-in.",
+   "intro": "A phased approach, so one property proves the flow before it scales.",
+   "steps": [
+    "Discovery call and requirements",
+    "PMS, lock and hardware check",
+    "Pilot at one property",
+    "Staff training",
+    "Rollout and support"
+   ],
+   "points": [
+    {
+     "t": "Timelines follow your stack",
+     "b": "PMS access, lock hardware and internal approvals shape the schedule. We agree a plan after discovery."
+    },
+    {
+     "t": "Training before go-live",
+     "b": "Front-desk and operations teams are walked through the flow before guests use it."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/ChatGPT_Image_Aug_18_2026_09_29_55_PM.webp",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/ChatGPT_Image_Aug_18%2C_2026%2C_09_29_55_PM.webp",
+    "fallback": "./assets/images/products/solutions.svg",
+    "alt": "Technovyn deployment at a hotel property"
+   }
+  },
+  "case-studies": {
+   "label": "Case Studies",
+   "title": "Case studies",
+   "description": "Proof-of-concept scenarios showing how Technovyn fits boutique hotels, resorts and hotel groups.",
+   "eyebrow": "Customers · Proof of concept",
+   "heading": "Proof-of-concept scenarios.",
+   "intro": "Illustrative scenarios showing where Technovyn fits and how a pilot is structured. They are example scenarios, not customer results. Customer stories are published only with written approval.",
+   "cases": [
+    {
+     "t": "Boutique hotel: guest arrival",
+     "b": "Goal: shorten arrival and free the desk for welcome. Pilot: phone-based self check-in with ID capture and a digital key for one room block, synced to the PMS."
+    },
+    {
+     "t": "Resort: peak-hour check-in",
+     "b": "Goal: ease queues at busy arrival windows. Pilot: lobby kiosks alongside the desk, with staff handling exceptions and VIP arrivals."
+    },
+    {
+     "t": "Hotel group: consistent journey",
+     "b": "Goal: one standard flow across properties. Pilot: shared templates and portfolio view at one property, then a phased rollout to the group."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/1771.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/1771.jpg",
+    "fallback": "./assets/images/products/kiosks.svg",
+    "alt": "Hotel team using Technovyn at the front desk"
+   }
+  },
+  "pricing": {
+   "label": "Pricing",
+   "title": "Pricing",
+   "description": "Quote-based Technovyn pricing for single hotels, multi-property groups and custom estates.",
+   "eyebrow": "Customers · Pricing",
+   "heading": "Pricing shaped around your property.",
+   "intro": "Pricing is quote-based and tailored to your property. These plans show how a proposal is structured.",
+   "tiers": [
+    {
+     "t": "Single property",
+     "b": "For one hotel or resort.",
+     "list": [
+      "Self check-in flow",
+      "PMS sync (where supported)",
+      "Smart lock integration (optional)"
+     ]
+    },
+    {
+     "t": "Multi-property",
+     "b": "For groups and operators.",
+     "list": [
+      "Everything in Single property",
+      "Portfolio view and shared templates",
+      "Phased rollout planning"
+     ]
+    },
+    {
+     "t": "Custom",
+     "b": "For complex or large estates.",
+     "list": [
+      "Custom integrations",
+      "Security review support",
+      "Dedicated onboarding plan"
+     ]
+    }
+   ],
+   "points": [
+    {
+     "t": "What affects a quote",
+     "b": "Number of rooms and properties, modules chosen, hardware, PMS integration effort and support level."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/zyniq2.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/zyniq2.jpg",
+    "fallback": "./assets/images/products/solutions.svg",
+    "alt": "Digital registration card used in a Technovyn pilot"
+   }
+  },
+  "faq": {
+   "label": "FAQ",
+   "title": "Frequently asked questions",
+   "description": "Answers to common questions about Technovyn check-in, smart locks, PMS sync and data handling.",
+   "eyebrow": "Customers · FAQ",
+   "heading": "Common questions.",
+   "intro": "Can’t find yours? Send it through the contact form.",
+   "faq": [
+    {
+     "q": "Which PMS systems do you work with?",
+     "a": "Compatibility is confirmed per property. Share your PMS name on the contact form and we’ll confirm what’s possible."
+    },
+    {
+     "q": "Which smart locks are supported?",
+     "a": "Our smart lock integration is built around TTLock / Sciener. Specific lock models and gateways are confirmed before rollout."
+    },
+    {
+     "q": "Do guests need to download an app?",
+     "a": "Check-in can run in the phone browser or on a lobby kiosk. Exact flows are confirmed during setup."
+    },
+    {
+     "q": "How is guest ID data handled?",
+     "a": "Retention, storage and local registration requirements differ by country and property. We review these with you and your legal owners."
+    },
+    {
+     "q": "Can staff override the automated flow?",
+     "a": "Yes. Exceptions can be routed to a team member, and staff can complete check-in manually."
+    },
+    {
+     "q": "Does the AI Concierge replace my team?",
+     "a": "No. It handles routine questions and passes anything sensitive or complex to staff."
+    },
+    {
+     "q": "How long does deployment take?",
+     "a": "It depends on your PMS, hardware and approvals. A plan is confirmed after discovery."
+    },
+    {
+     "q": "How much does it cost?",
+     "a": "Quotes are tailored to each property. See the Pricing page for what affects a quote."
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/image2.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/image2.jpg",
+    "fallback": "./assets/images/products/kiosks.svg",
+    "alt": "Self check-in kiosk and guest questions"
+   }
+  },
+  "blog": {
+   "label": "Blogs",
+   "title": "Perspectives",
+   "description": "Original perspectives from Technovyn Innovations on hospitality and technology.",
+   "eyebrow": "The journal",
+   "heading": "Thoughts on technology and hospitality.",
+   "intro": "Original perspectives on hotel management software, hotel operations and guest experience, and booking and distribution.",
+   "categories": [
+    "Hotel Management Software",
+    "Hotel Operations & Guest Experience",
+    "Hotel Booking & Distribution",
+    "Tourism & Festivals"
+   ],
+   "articles": [
+    {
+     "slug": "blog-choosing-hotel-management-software",
+     "category": "Hotel Management Software",
+     "date": "December 2026",
+     "title": "Choosing hotel management software: questions worth asking",
+     "description": "A practical set of questions for hotels evaluating property management and operations software.",
+     "intro": "Hotel management software sits at the centre of daily work. A calm, structured evaluation helps teams choose a system that fits how the property actually runs.",
+     "sections": [
+      {
+       "t": "Map the daily workflow first",
+       "b": "List what front desk, housekeeping, reservations and finance teams do each day. Software should reduce handoffs and re-keying in those routines, not add new steps."
+      },
+      {
+       "t": "Check how systems connect",
+       "b": "Ask how the platform exchanges data with booking channels, locks, payments and guest-facing tools. Integration scope should be confirmed for your property, not assumed from a feature list."
+      },
+      {
+       "t": "Plan for people and rollout",
+       "b": "Training, support hours and a phased go-live matter as much as features. A pilot at one property is a low-risk way to prove the fit before extending it."
+      }
+     ]
+    },
+    {
+     "slug": "blog-technology-in-service-of-hospitality",
+     "title": "Technology in service of hospitality",
+     "description": "A Technovyn perspective on keeping people and service at the centre of hospitality technology decisions.",
+     "intro": "Good hospitality is remembered as a human experience. Technology belongs in the conversation when it helps people deliver that experience with greater clarity and care.",
+     "sections": [
+      {
+       "t": "Start with the work",
+       "b": "Before selecting a digital tool, understand the work it is meant to support. Listen to the people involved, map the steps they take and identify where the current process creates uncertainty or unnecessary repetition."
+      },
+      {
+       "t": "Keep the guest experience in view",
+       "b": "Operational changes influence the guest journey. Consider each touchpoint from the perspective of the guest and the team member supporting them, then decide where technology can be useful without becoming the experience itself."
+      },
+      {
+       "t": "Confirm the details",
+       "b": "Product capabilities, integrations, availability and data responsibilities should be verified for the specific property and deployment. Clear answers make a technology decision more grounded and easier to evaluate."
+      }
+     ],
+     "category": "Hotel Operations & Guest Experience",
+     "date": "December 2026"
+    },
+    {
+     "slug": "blog-booking-and-distribution-data-in-step",
+     "category": "Hotel Booking & Distribution",
+     "date": "December 2026",
+     "title": "Keeping booking and distribution data in step",
+     "description": "Why consistent reservation data across booking channels and the PMS matters for hotel teams and guests.",
+     "intro": "Reservations arrive from many places. When the booking and distribution picture is consistent, teams spend less time reconciling and guests meet fewer surprises on arrival.",
+     "sections": [
+      {
+       "t": "One reservation record",
+       "b": "Aim for a single, current view of each booking, including dates, room assignment and guest details, so every team works from the same information."
+      },
+      {
+       "t": "Watch the handoff to arrival",
+       "b": "Pre-arrival data is only useful when it reaches check-in tools intact. Confirm how reservation changes flow through to kiosks, digital keys and the front desk."
+      },
+      {
+       "t": "Review exceptions regularly",
+       "b": "Overbooking risk, rate mismatches and cancellations are easier to manage when exceptions are reviewed on a routine rather than discovered at the desk."
+      }
+     ]
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/unnamed.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/unnamed.jpg",
+    "fallback": "./assets/images/products/solutions.svg",
+    "alt": "Hotel technology articles from Technovyn"
+   }
+  },
+  "careers": {
+   "label": "Careers",
+   "title": "Careers",
+   "description": "Careers at Technovyn Innovations.",
+   "eyebrow": "Careers",
+   "heading": "Build thoughtful technology for hospitality.",
+   "intro": "Technovyn works at the intersection of technology and hospitality. We are always glad to hear from people who care about both.",
+   "points": [
+    {
+     "t": "Open roles",
+     "b": "We do not have a role listed right now. New openings are shared on this page as they come up."
+    },
+    {
+     "t": "Introduce yourself",
+     "b": "Send a short note through the contact form and choose General as the enquiry type.",
+     "href": "contact"
+    }
+   ],
+   "image": {
+    "src": "./assets/images/site/25198.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/25198.jpg",
+    "fallback": "./assets/images/products/solutions.svg",
+    "alt": "Working at Technovyn Innovations"
+   }
+  },
+  "privacy-policy": {
+   "label": "Privacy Policy",
+   "title": "Privacy Policy",
+   "description": "How Technovyn Innovations collects, uses and protects information submitted through this website.",
+   "eyebrow": "Legal",
+   "heading": "Privacy Policy",
+   "intro": "This policy explains how information submitted through this website is handled. Last updated December 2026.",
+   "points": [
+    {
+     "t": "Who we are",
+     "b": "Technovyn Innovations is a brand operated by Cherryzenix Innovations Pvt. Ltd. (\"we\", \"us\"). For privacy questions, email sales@technovyninnovations.com."
+    },
+    {
+     "t": "Information we collect",
+     "b": "When you use the contact form we collect your name, business email, company, country, phone number, product interest, enquiry type, current PMS (optional) and your message. We do not ask for guest or payment data through this website."
+    },
+    {
+     "t": "How we use it",
+     "b": "We use this information to respond to your enquiry, arrange demos, share product information you asked for and keep a record of our conversation. We do not sell your personal information."
+    },
+    {
+     "t": "Sharing and hosting",
+     "b": "Form submissions are processed by our website hosting and form-handling providers and by team members who respond to enquiries. We share information with others only where needed to serve your request or where the law requires it."
+    },
+    {
+     "t": "Retention",
+     "b": "We keep enquiry records for as long as needed to follow up and maintain a business relationship, then delete or anonymise them."
+    },
+    {
+     "t": "Your choices",
+     "b": "You may ask to access, correct or delete the personal information you sent us by emailing sales@technovyninnovations.com. Interactive demos on this site run in your browser and send nothing to us."
+    },
+    {
+     "t": "Cookies and third parties",
+     "b": "This site loads a web font from Google Fonts and links to external sites such as social networks and maps, which have their own privacy practices."
+    },
+    {
+     "t": "Changes",
+     "b": "We may update this policy and will revise the date above when we do."
+    }
+   ],
+   "image": {
+    "src": "",
+    "alt": ""
+   }
+  },
+  "contact": {
+   "label": "Contact",
+   "title": "Contact Technovyn",
+   "description": "Request a demo or ask Technovyn about check-in, smart locks, PMS sync and AI concierge.",
+   "eyebrow": "Start a conversation",
+   "heading": "Let’s talk about your operation.",
+   "intro": "Share a little about your needs. Our team will review your enquiry and follow up during working hours.",
+   "products": [
+    "Self check-in kiosks",
+    "Smart locks (TTLock / Sciener)",
+    "PMS sync",
+    "AI Concierge",
+    "OCR ID verification",
+    "Multi-property",
+    "Other / not sure"
+   ],
+   "enquiryTypes": [
+    "Demo",
+    "Product Information",
+    "Partnership",
+    "Feedback",
+    "General"
+   ],
+   "image": {
+    "src": "./assets/images/site/zyniq3.jpg",
+    "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/zyniq3.jpg",
+    "fallback": "./assets/images/products/solutions.svg",
+    "alt": "Digital signature capture during guest onboarding"
+   },
+   "feedback": {
+    "eyebrow": "Share feedback",
+    "heading": "Tell us how we did.",
+    "intro": "Your feedback goes straight to the team. With your permission, we may publish it in Reviews.",
+    "products": [
+     "Self check-in kiosks",
+     "Smart locks (TTLock / Sciener)",
+     "PMS sync",
+     "AI Concierge",
+     "OCR ID verification",
+     "Multi-property",
+     "Other / not sure"
+    ],
+    "submitLabel": "Send feedback"
+   }
+  }
+ },
+ "laravelPages": [
+  "kiosks",
+  "smart-locks",
+  "pms-sync",
+  "ai-concierge",
+  "roi-calculator",
+  "ocr-verification",
+  "multi-property",
+  "integrations",
+  "security",
+  "deployment",
+  "case-studies",
+  "pricing",
+  "faq"
+ ],
+ "reviews": {
+  "heading": "What hotel teams say",
+  "intro": "Reviews carried over from our previous website. New reviews are published only with the author's permission.",
+  "items": [
+   {
+    "quote": "Technovyn's platforms simplified our registration & check-in, boosting guest satisfaction wonderfully.",
+    "name": "Rajesh Kumar",
+    "role": "",
+    "tag": "Check-in platform"
+   },
+   {
+    "quote": "Reliable document management with Scan-Inn helped us reduce paperwork hassle effectively.",
+    "name": "Anjali Sharma",
+    "role": "",
+    "tag": "Scan-Inn"
+   },
+   {
+    "quote": "Staflo's contactless check-in enhanced safety and speed in our busy resort.",
+    "name": "Vikram Sethi",
+    "role": "",
+    "tag": "Staflo"
+   },
+   {
+    "quote": "API support from Technovyn ensured smooth integration with our existing PMS system.",
+    "name": "Pooja Mehta",
+    "role": "",
+    "tag": "PMS integration"
+   },
+   {
+    "quote": "Excellent 24/7 help; quick resolutions kept our operations running flawlessly.",
+    "name": "Rohan Mehta",
+    "role": "",
+    "tag": "Support"
+   },
+   {
+    "quote": "Custom software development matched our unique workflows, improving overall efficiency.",
+    "name": "Ramya Sri",
+    "role": "",
+    "tag": "Custom software"
+   }
+  ],
+  "emptyTitle": "Be among the first to review Technovyn.",
+  "emptyBody": "Reviews from hotel partners appear here once approved. If you have worked with us, your feedback shapes what we build next.",
+  "ctaLabel": "Share Feedback",
+  "ctaHref": "./contact.html?type=feedback#feedback",
+  "eyebrow": "Reviews",
+  "prompts": [
+   "What problem were you solving at the front desk?",
+   "What changed for your team and your guests?",
+   "What should we improve next?"
+  ],
+  "itemsSchema": {
+   "quote": "Approved review text",
+   "name": "Reviewer name",
+   "role": "Role, Property, City",
+   "rating": 5,
+   "date": "2026-12"
+  },
+  "homeCount": 3,
+  "homeCta": "Read all reviews",
+  "source": "From our previous website"
+ },
+ "extraLinks": {
+  "reviews": {
+   "label": "Reviews",
+   "href": "./case-studies.html#reviews"
+  }
+ },
+ "suite": {
+  "eyebrow": "The Technovyn suite",
+  "heading": "Products hotel teams already know.",
+  "intro": "The same products from our existing site, now part of one connected guest journey.",
+  "items": [
+   {
+    "name": "Zyniq",
+    "tag": "Paperless onboarding",
+    "body": "Guests register digitally before arrival with digital RegCards and secure signatures, synced to the PMS.",
+    "href": "pms-sync",
+    "image": {
+     "src": "./assets/images/site/zyniq1.jpg",
+     "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/zyniq1.jpg",
+     "fallback": "./assets/images/products/sync.svg",
+     "alt": "Zyniq paperless guest onboarding"
+    }
+   },
+   {
+    "name": "Scan-Inn",
+    "tag": "Pre check-in",
+    "body": "Guests upload ID, fill in details and sign before they travel, so arrival becomes a quick check-in.",
+    "href": "ocr-verification",
+    "image": {
+     "src": "./assets/images/site/scanInn2.jpg",
+     "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/scanInn2.jpg",
+     "fallback": "./assets/images/products/ocr.svg",
+     "alt": "Scan-Inn pre check-in ID upload"
+    }
+   },
+   {
+    "name": "Staflo",
+    "tag": "Mobile front desk",
+    "body": "Staff check guests in, capture ID, take payments and issue keys from one tablet, anywhere in the hotel.",
+    "href": "kiosks",
+    "image": {
+     "src": "./assets/images/site/Screenshot-2025-08-01-172530.png",
+     "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/Screenshot%202025-08-01%20172530.png",
+     "fallback": "./assets/images/products/concierge.svg",
+     "alt": "Staflo mobile front desk app"
+    }
+   },
+   {
+    "name": "StayMate KIOSK",
+    "tag": "Self check-in",
+    "body": "A lobby kiosk for ID scan, booking confirmation, payment and key issue, connected to your PMS.",
+    "href": "kiosks",
+    "image": {
+     "src": "./assets/images/site/image1.jpg",
+     "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/image1.jpg",
+     "fallback": "./assets/images/products/kiosks.svg",
+     "alt": "StayMate self-service check-in kiosk"
+    }
+   },
+   {
+    "name": "OpTracker",
+    "tag": "Hotel operations",
+    "body": "Housekeeping, maintenance and task tracking with live room status and one dashboard for managers.",
+    "href": "multi-property",
+    "image": {
+     "src": "./assets/images/site/OpTracker3.jpg",
+     "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/OpTracker3.jpg",
+     "fallback": "./assets/images/products/multi.svg",
+     "alt": "OpTracker maintenance tracking"
+    }
+   },
+   {
+    "name": "Passport & ID Scanner",
+    "tag": "Document capture",
+    "body": "Reads the MRZ and uses OCR to capture passports, visas and national IDs in seconds, syncing to the PMS.",
+    "href": "ocr-verification",
+    "image": {
+     "src": "./assets/images/site/Lucid_Origin_Hyperrealistic_11_image_of_a_modern_passport_and__1.jpg",
+     "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/Lucid_Origin_Hyperrealistic_11_image_of_a_modern_passport_and__1.jpg",
+     "fallback": "./assets/images/products/ocr.svg",
+     "alt": "Passport and ID scanner"
+    }
+   },
+   {
+    "name": "Digital Locks",
+    "tag": "Room access",
+    "body": "Fingerprint, keypad and RFID, and glass lock styles with guest access and access-event records.",
+    "href": "smart-locks",
+    "image": {
+     "src": "./assets/images/site/dd.webp",
+     "remote": "https://technovyninnovations.com/appassets/mediaassets/67838785c48a4b4da68309a55a3f5c7e/image/dd.webp",
+     "fallback": "./assets/images/products/locks.svg",
+     "alt": "Fingerprint digital door lock"
+    }
+   }
+  ]
+ },
+ "automation": {
+  "publishMode": "draft",
+  "_note": "publishMode: 'draft' (open a PR for review) or 'auto' (publish and deploy with no review). The GitHub variable PUBLISH_MODE overrides this."
+ }
 }

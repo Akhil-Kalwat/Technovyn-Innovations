@@ -1,0 +1,3 @@
+[
+  {"op": "update", "path": "pages.kiosks.points", "match": {"t": "Branded and multilingual"}, "value": {"b": "Example only: edit this text, then apply the file."}}
+]

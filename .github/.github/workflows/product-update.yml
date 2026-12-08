@@ -1,0 +1,42 @@
+# Prompt-driven product updates: Actions tab > "product-update" > Run workflow > type what changed. The model edits site-data.json (never
+# contact, legal, brand or nav), the site rebuilds, and the result is opened as a pull request (or pushed straight to main in auto mode).
+# Instructions to the model: prompts/product-update-system.md. Needs the GEMINI_API_KEY (or ANTHROPIC_API_KEY) secret and the same permissions as content-pipeline.yml.
+name: product-update
+on:
+  workflow_dispatch:
+    inputs:
+      prompt: {description: "What changed, e.g. Kiosk now supports Arabic and Hindi screens", required: true}
+      pages: {description: "Optional comma list of page slugs, e.g. kiosks,ocr-verification", required: false}
+      mode: {description: "pr or auto (blank = PUBLISH_MODE variable)", required: false}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions: {contents: write, pull-requests: write}
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      MODE: ${{ inputs.mode || (vars.PUBLISH_MODE == 'auto' && 'auto') || 'pr' }}
+      PROMPT: ${{ inputs.prompt }}
+      PAGES: ${{ inputs.pages }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Apply the prompt
+        run: |
+          if [ -n "$PAGES" ]; then python3 tools/apply_update.py --prompt "$PROMPT" --pages "$PAGES"; else python3 tools/apply_update.py --prompt "$PROMPT"; fi
+      - name: Layout check
+        run: python3 tools/check_layout.py
+      - name: Auto mode, push to main
+        if: ${{ env.MODE == 'auto' }}
+        run: |
+          git config user.name "technovyn-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A; git diff --cached --quiet || (git commit -m "Product update: ${PROMPT:0:60}" && git push)
+      - name: Review mode, open a pull request
+        if: ${{ env.MODE != 'auto' }}
+        uses: peter-evans/create-pull-request@v6
+        with:
+          title: "Product update: ${{ inputs.prompt }}"
+          branch: content/product-update
+          commit-message: "Product update from prompt"

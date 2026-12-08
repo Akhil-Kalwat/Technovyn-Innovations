@@ -1,0 +1,56 @@
+# Monthly festival + tourism blog drafts and newsletter for Pune, Dubai and Riyadh.
+#
+# Setup (once): push this folder to GitHub, connect the repo to Netlify (build command: python3 build.py, publish directory: .).
+# GitHub > Settings > Secrets and variables > Actions:
+#   Secret    GEMINI_API_KEY          your Google AI Studio key (or ANTHROPIC_API_KEY). Without a key you get template drafts.
+#   Variable  PUBLISH_MODE            "draft" (default: opens a pull request for review) or "auto" (publishes and deploys by itself)
+#   Variable  GEMINI_MODEL            optional, default gemini-2.5-flash
+#   The key is only ever read from the environment (tools/gemini_client.py); it is never written to a file or a log.
+#   Prompts live in prompts/ (blog-system.md, blog-user.md, newsletter-intro-user.md).
+#   Secret    NEWSLETTER_WEBHOOK_URL  optional: Make / Zapier / n8n URL that sends the newsletter (auto mode only)
+# Settings > Actions > General > Workflow permissions: "Read and write" and tick "Allow GitHub Actions to create pull requests".
+name: monthly-content
+on:
+  schedule: [{cron: "0 4 25 * *"}]   # 25th of every month, 04:00 UTC, drafts for NEXT month
+  workflow_dispatch:
+    inputs:
+      month: {description: "YYYY-MM (blank = next month)", required: false}
+      mode: {description: "draft or auto (blank = PUBLISH_MODE variable)", required: false}
+jobs:
+  drafts:
+    runs-on: ubuntu-latest
+    permissions: {contents: write, pull-requests: write}
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      NEWSLETTER_WEBHOOK_URL: ${{ secrets.NEWSLETTER_WEBHOOK_URL }}
+      PUBLISH_MODE: ${{ inputs.mode || vars.PUBLISH_MODE || 'draft' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Generate blog drafts and newsletter
+        run: python3 pipeline/generate_drafts.py ${{ inputs.month && format('--month {0}', inputs.month) || '' }}
+      - name: Publish (auto mode only)
+        if: ${{ env.PUBLISH_MODE == 'auto' }}
+        run: python3 publish_drafts.py --mode auto
+      - name: Layout check (stops a broken site from being committed)
+        if: ${{ env.PUBLISH_MODE == 'auto' }}
+        run: python3 tools/check_layout.py
+      - name: Send newsletter (auto mode only, optional)
+        if: ${{ env.PUBLISH_MODE == 'auto' && env.NEWSLETTER_WEBHOOK_URL != '' }}
+        run: python3 pipeline/send_newsletter.py
+      - name: Auto mode, commit straight to main (Netlify deploys it)
+        if: ${{ env.PUBLISH_MODE == 'auto' }}
+        run: |
+          git config user.name "technovyn-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A; git diff --cached --quiet || (git commit -m "Auto-publish festival and tourism content" && git push)
+      - name: Draft mode, open a pull request to review
+        if: ${{ env.PUBLISH_MODE != 'auto' }}
+        uses: peter-evans/create-pull-request@v6
+        with:
+          title: "Monthly festival and tourism drafts"
+          body: "Edit a draft in pipeline/drafts/, set \"status\": \"approved\", then run `python3 publish_drafts.py` locally, or switch PUBLISH_MODE to auto."
+          branch: content/monthly-drafts
+          commit-message: "Add monthly content drafts"

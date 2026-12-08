@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://technovyn.netlify.app/sitemap.xml

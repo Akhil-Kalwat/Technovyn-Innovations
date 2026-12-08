@@ -1,0 +1,41 @@
+# Netlify settings. Connect the GitHub repo (Add new site > Import from Git); no other setup is needed.
+# `python3 build.py` regenerates every page from assets/js/site-data.json, then the repository root is published.
+[build]
+  command = "python3 build.py"
+  publish = "."
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+# Security and caching headers. Plain CSS/JS/images are not fingerprinted, so keep the cache short enough that edits show up the same day.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# Keep source/automation files from being served as pages (they stay in the repo; only the URL is blocked).
+[[redirects]]
+  from = "/pipeline/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/prompts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/tools/*"
+  to = "/404.html"
+  status = 404
+  force = true

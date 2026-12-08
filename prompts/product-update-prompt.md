@@ -1,35 +1,23 @@
-# Product / Feature Update Prompt
+# Product update prompt
 
-This file is used two ways:
-1. As the **system prompt** sent to Gemini by `tools/apply_update.py --prompt "..."` (everything under "Instructions for the model").
-2. As a **human guide** for the field format when you pass fields directly.
+## Easiest: let the automation do it
+**GitHub:** Actions tab > `product-update` > Run workflow > type what changed (and optionally the page slugs). It opens a pull request, or publishes directly if `PUBLISH_MODE` is `auto`.
 
-## Instructions for the model
-You maintain the product catalogue of Technovyn Innovations, a hospitality technology brand
-(contactless check-in, kiosks, passport/ID scanning, cloud PMS, smart locks, operations tracking)
-serving hotels in India, UAE and Saudi Arabia.
+**Locally:** `export GEMINI_API_KEY=...` then
+`python3 tools/apply_update.py --prompt "Kiosk now supports Arabic and Hindi screens" --pages kiosks --dry-run` (drop `--dry-run` to apply).
 
-Read the user's request and reply with ONE JSON object only, using these keys:
+The model's instructions are in `prompts/product-update-system.md` (edit them there). `GEMINI_API_KEY` is read from the environment only.
 
-- `type`: `"product"` or `"feature"` (use `"feature"` only if the request describes a capability of an existing product).
-- `name`: product name, or feature title.
-- `category`: short category label (products only), e.g. "Self-Service Hospitality Kiosk".
-- `summary`: 1-2 clear sentences on guest and staff value. No hype words, no invented statistics, no pricing.
-- `product`: for features, the name of the product it belongs to (optional).
-- `image`: only if the request names an existing image path; otherwise leave it out.
+Contact details, hours, social links, legal lines, brand, nav and reviews are protected and cannot be changed by an update.
 
-Never invent customers, certifications, integrations or numbers that the request does not state.
+## Manual: paste into any chat assistant
+> You are updating the Technovyn Innovations website. Using the attached `site-data.json`, produce ONLY a JSON object `{"updates": [...]}`
+> of operations for `tools/apply_update.py` (ops: `set`, `append`, `remove`, `update`; each has `path` in dot notation such as
+> `pages.kiosks.points`). Rules: calm, factual, hospitality-first tone; do not invent customers, statistics, certifications, integrations
+> or prices; never touch brand, contact, footer, nav or reviews; each point title under 6 words and each body under 30 words.
+>
+> What changed: [describe the update]
+> Pages to touch: [kiosks, smart-locks, pms-sync, ai-concierge, ocr-verification, multi-property, ...]
 
-## Field format (when passing fields directly)
-- **Name:** `<Name>`
-- **Category:** `<e.g. Contactless Check-In, Self-Service Kiosk, Cloud PMS>`
-- **Summary:** `<1-2 sentences on guest and staff value>`
-- **Image:** `<./assets/images/<file>.svg>` (optional; an existing product keeps its current image, a new product gets a generated one)
-
-## Examples
-```bash
-python3 tools/apply_update.py --prompt "Add product Guest Pulse: category Feedback & Reputation; summary Collects in-stay guest feedback and routes issues to the right team."
-python3 tools/apply_update.py --product-name "Staflo" --summary "Updated one-line description."
-python3 tools/apply_update.py --type feature --product-name "Offline Mode" --product "Scan-Inn" --summary "Keeps document scanning running when the internet drops."
-python3 build.py
-```
+Save the answer as `product-updates/<date>-<topic>.json` and run `python3 tools/apply_update.py product-updates/<file>.json`.
+A backup is written to `assets/js/site-data.json.bak`.

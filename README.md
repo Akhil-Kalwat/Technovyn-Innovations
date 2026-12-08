@@ -1,71 +1,57 @@
-# Technovyn Innovations - Static Site & Automation Bundle
+# Technovyn Innovations: static site (20 pages + 3 articles)
 
-A 20-page static site (relative `./` paths, no framework). All content lives in `assets/js/site-data.json`; `build.py` turns it into the HTML pages.
+Preview: open `index.html`, or drag this whole folder onto Netlify Drop (forms on `contact.html` are detected automatically).
+Everything is driven by `assets/js/site-data.json`. After editing it run `python3 build.py` (no dependencies) to regenerate every page. All paths are relative (`./`).
 
-```bash
-python3 build.py              # regenerate all 20 HTML pages
-python3 tools/verify_site.py  # check links, images and social links
-```
-
-## Social links
-Instagram, X, LinkedIn and Facebook are defined once under `socials` in `assets/js/site-data.json` and appear in the header and footer of every page, each with `target="_blank" rel="noopener noreferrer"`:
-
-| Network | URL |
+## Where to paste things
+| What | Where in `assets/js/site-data.json` |
 |---|---|
-| Instagram | https://www.instagram.com/technovyn_innovations |
-| X (Twitter) | https://x.com/OpenWeaverInc |
-| LinkedIn | https://www.linkedin.com/company/technovyn-innovations/ |
-| Facebook | https://www.facebook.com/OpenWeaver/ |
+| Official logo | `brand.logo` (SVG or PNG, square works best). Drop the file in `assets/images/`. Also replace `favicon.*` and `og-image.png` if the logo changes. |
+| Exact office pins | `contact.locations[i]`: `placeUrl` (Google Maps Share > Copy link), or `lat` + `lng`, or `address`. Priority: placeUrl > lat/lng > address > "Technovyn Innovations, City" search. Optional `embedUrl` for a custom map embed. |
+| Social links | `contact.social[]` (Instagram, Facebook, YouTube, X, LinkedIn). `build.py` accepts only https account URLs on the platform's own domain (Instagram and X must carry a real handle; twitter.com is rewritten to x.com). Empty, `#`, placeholder or wrong-domain values fall back to the platform home page and print a warning. Every link opens in a new tab with `rel="noopener noreferrer"`. |
+| Product images | Every page/product has `image: {src, remote, fallback, alt}`; the home hero uses `pages.index.heroImage`; the 7-product suite is `suite.items[]`. `src` = local copy in `assets/images/site/`, `remote` = the image on the previous site, `fallback` = bundled illustration. Run `python3 tools/fetch_images.py` once on a normal internet connection to save the local copies. |
+| Reviews | `reviews.items[]`: `{quote, name, role, tag, rating}`. `rating` is optional (the six carried over from the old site have none, so no stars are shown). Home shows `reviews.homeCount`, `case-studies.html#reviews` shows all. |
+| Demo button | `contact.demoCta` (label, short label, link). |
+| Default theme | `brand.defaultTheme`: `dark`, `light` or `system`. Visitor choice is saved in `localStorage` (`tv-theme`). |
+| Domain / sitemap | `brand.siteUrl` (set to `https://technovyn.netlify.app`; enables canonical tags, absolute `og:image` and `sitemap.xml`). Change it if the domain changes. |
 
-To change one, edit it in `site-data.json` and run `python3 build.py`.
+## Theme
+`assets/css/theme.css` (loaded last) holds both themes as tokens at the top: Obsidian (dark) and Daylight (bright). Toggle sits in the header; an inline script in `<head>` applies the saved theme before paint (no flash).
 
-## Prompt-driven product / feature updates
-`tools/apply_update.py` adds or updates entries in `site-data.json`. Existing entries are **merged** (only the fields you give change), an existing product image is never replaced unless you pass `--image`, and existing image files are never overwritten. A brand-new product automatically gets its own generated visual (`assets/images/product-<id>.svg`).
+## Contact, enquiry and feedback
+`contact.html` has two Netlify forms: `contact` (Enquiry) and `feedback`. `?type=feedback` or `#feedback` opens Feedback mode; `?type=demo` etc. preselect the enquiry type. Reviews and Share Feedback buttons link to `./contact.html?type=feedback#feedback`.
 
-**Example - run a prompt update, then rebuild**
-```bash
-python3 tools/apply_update.py --prompt "Add product Guest Pulse: category Feedback & Reputation; summary Collects in-stay guest feedback and routes issues to the right team."
-python3 build.py
-```
+## Images from the previous site
+`python3 tools/fetch_images.py` downloads every image listed in `site-data.json` into `assets/images/site/` and rebuilds. Until you run it each `<img>` loads the live URL from technovyninnovations.com, and if that is unavailable the bundled illustration, so nothing shows as broken. Which old image maps to which page is set in `site-data.json`; change `remote`/`src` to remap.
 
-**Other ways**
-```bash
-# Edit one field of an existing product (image stays as-is)
-python3 tools/apply_update.py --product-name "Staflo" --summary "New one-line description."
+## Hero motion
+`assets/js/hero.js` + `assets/css/polish.css`: the hero image floats slowly; pointer hover tilts it in 3D, touch drags it, a click/tap sends a ripple and a small pop. Only the hero and its two chips move; cards just lift a few pixels on hover. All of it is off under `prefers-reduced-motion`.
 
-# Add a feature (shown in a "Platform Features" section on products.html)
-python3 tools/apply_update.py --type feature --product-name "Offline Mode" --product "Scan-Inn" --summary "Keeps scanning running when the internet drops."
+## Automation (blogs, newsletters, product updates)
+**One-time setup (about 15 minutes)**
+1. Create a GitHub repo and push this folder. Netlify > Add new site > Import from Git > build command `python3 build.py`, publish directory `.`. Every push now redeploys.
+2. GitHub repo > Settings > Secrets and variables > Actions: add secret `GEMINI_API_KEY` (key from Google AI Studio). Optional: variable `GEMINI_MODEL`, secret `ANTHROPIC_API_KEY` (alternative provider), secret `NEWSLETTER_WEBHOOK_URL`.
+3. Settings > Actions > General > Workflow permissions: Read and write, and tick "Allow GitHub Actions to create pull requests".
+4. Add variable `PUBLISH_MODE`: `draft` (review first, default) or `auto` (fully hands-off). Flip it any time.
+5. Test: Actions > `monthly-content` > Run workflow. Then Actions > `product-update` > Run workflow with a sentence such as "Kiosk now supports Arabic and Hindi screens".
 
-# Preview without writing
-python3 tools/apply_update.py --dry-run --prompt "..."
-```
-With `GEMINI_API_KEY` set in your shell (`export GEMINI_API_KEY=...`), free-form prompts are interpreted by Gemini using `prompts/product-update-prompt.md`. Without a key (or with `--offline`) a built-in parser reads prompts written as `Add product <Name>: category <...>; summary <...>` or `Name: ...; Category: ...; Summary: ...`.
+**What runs**
+* `monthly-content` (25th of each month) reads `pipeline/calendar.json`, writes next month's festival/tourism blog drafts and a newsletter (`pipeline/drafts/newsletter-YYYY-MM.html/.txt/.json`). `draft` mode opens a pull request: merge it after setting `"status": "approved"` on the drafts you want. `auto` mode publishes, rebuilds and pushes to main, so Netlify deploys with no action from you.
+* Events marked `confirm` (festival dates move yearly) get a visible "check official dates" section in auto mode, and AI text containing `%`, currency or malformed output is rejected in favour of the template draft. Still skim the live blog now and then.
+* Newsletters are only emailed if you set `NEWSLETTER_WEBHOOK_URL` (Make, Zapier, n8n or a Brevo/Mailchimp automation that receives `{subject, html, text}`) and run in auto mode. Otherwise the file is ready to paste into your email tool.
+* `product-update` workflow, or locally `python3 tools/apply_update.py --prompt "..." [--pages kiosks] [--dry-run]`. See `prompts/product-update-prompt.md`. Contact, legal, brand, nav and reviews are protected.
 
-## Festival / tourism blog & newsletter automation
-| File | Role |
-|---|---|
-| `pipeline/calendar.json` | Festival & tourism calendar (India, UAE, Saudi). Drafts are written `lead_months` (default 1) ahead. Lunar-calendar events use `months_by_year` - **review/extend yearly**. |
-| `pipeline/generate_drafts.py` | Calls Gemini (`GEMINI_API_KEY`) and writes a blog post + newsletter draft to `pipeline/drafts/`. |
-| `publish_drafts.py` | Adds Gemini drafts to `site-data.json` (`posts`, `newsletters`), saves each newsletter as `pipeline/published/newsletters/<id>.md`, then runs `python3 build.py`. Posts appear on `blogs.html`. |
-| `.github/workflows/ai-pipeline.yml` | Runs the above on the 1st of every month (09:00 IST) and on demand (**Actions > Run workflow**, optional month/force), verifies the site, and commits the result. |
+Local run without GitHub: `export GEMINI_API_KEY=...; python3 pipeline/generate_drafts.py --month 2027-01; python3 publish_drafts.py --mode auto`.
 
-Notes
-- If `GEMINI_API_KEY` is missing or the API call fails, only a *template* draft is written and it is **not** auto-published (`--include-template` overrides this).
-- Newsletters are generated and archived on the site, but **not emailed**. Paste the `.md` from `pipeline/published/newsletters/` into your mailing tool.
-- Run manually: `export GEMINI_API_KEY=...; python3 pipeline/generate_drafts.py --month 10; python3 publish_drafts.py`
-- Review generated posts on the site after publishing; remove any entry from `posts` in `site-data.json` and rebuild if needed.
+**AI prompts and key handling**
+* All instructions to the model live in `prompts/`: `blog-system.md` (voice, product list, accuracy rules), `blog-user.md` (per-event article brief), `newsletter-intro-user.md`, and `product-update-system.md` (website edits). Edit the wording there; `{placeholders}` are filled by `tools/llm.py` (`load_prompt`). `prompts/product-update-prompt.md` is the human guide.
+* `tools/gemini_client.py` talks to Gemini. `GEMINI_API_KEY` is read only from the environment (GitHub secret in CI, `export` locally); it is never written to a file, URL or log. `tools/llm.py` picks the provider and can fall back to `ANTHROPIC_API_KEY`.
+* AI output is rejected, and the template draft used instead, if it has digits, dates, percentages, currency, links, markup, hype or guarantee wording, or the wrong length. Festival dates still need a human check.
 
-## One-time manual setup
-1. **Push to GitHub** - create a new repository, then from this folder:
-   ```bash
-   git init && git add -A && git commit -m "Technovyn site"
-   git branch -M main
-   git remote add origin https://github.com/<you>/<repo>.git
-   git push -u origin main
-   ```
-2. **Add the Gemini key** - repo **Settings > Secrets and variables > Actions > New repository secret**, name `GEMINI_API_KEY`, value = your key from Google AI Studio.
-3. **Allow the workflow to push** - repo **Settings > Actions > General > Workflow permissions > Read and write permissions** (the workflow already requests `contents: write`).
-4. **Connect GitHub to Netlify** - Netlify **Add new site > Import an existing project > GitHub**, pick the repo, branch `main`, **Build command: (leave empty)**, **Publish directory: `.`**, then Deploy. Every push (including the bot's monthly commit) now auto-deploys.
-5. **Test it** - GitHub **Actions > Festival & Tourism Content Pipeline > Run workflow**. Check the new commit and the live Blogs page.
+## Checks
+`python3 tools/check_layout.py` prints `Layout OK` when: the flat root layout is intact, every page exists, every local link / image / CSS url / anchor resolves, X and Instagram links are valid and safe, prompts and scripts exist, and no API key is hardcoded. The workflows run it before anything is committed.
 
-The HTML files are committed, so Netlify needs no build step. To use Netlify Drop instead, drag the folder (not the ZIP) onto https://app.netlify.com/drop - automation then needs the GitHub route above.
+## Repository layout (everything directly in the repo root, no wrapper folder)
+`index.html` + the other generated pages, `build.py`, `publish_drafts.py` (launcher for `pipeline/publish_drafts.py`), `netlify.toml`, `assets/`, `pipeline/`, `tools/`, `prompts/`, `product-updates/`, `.github/workflows/`.
+
+`python3 build.py --laravel config/platform.php` still exports the same data for the Laravel app.

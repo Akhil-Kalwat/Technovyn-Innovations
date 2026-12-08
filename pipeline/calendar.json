@@ -1,18 +1,16 @@
 {
-  "_note": "Month-level festival & tourism calendar for India, UAE and Saudi Arabia. 'lead_months' = how many months ahead drafts are written. Lunar-calendar events use months_by_year; review and extend these yearly.",
-  "lead_months": 1,
+  "_note": "Tourism and festival calendar that feeds the blog and newsletter generator. Months are approximate recurring windows (1-12). Lunar and one-off events move every year: always confirm official dates before publishing. Add or remove events freely.",
   "events": [
-    {"id": "republic-day-getaways", "month": "01", "region": "India", "event": "Republic Day Long Weekends & Winter Getaways", "topic": "Handling Long-Weekend Arrival Rushes Without Front-Desk Queues"},
-    {"id": "holi-spring-travel", "month": "03", "region": "India", "event": "Holi & Spring Travel Season", "topic": "Fast Group & Family Check-In During Peak Travel"},
-    {"id": "eid-al-fitr-travel", "months_by_year": {"2027": "03", "2028": "02"}, "region": "UAE / Saudi Arabia", "event": "Eid al-Fitr Holiday Travel", "topic": "Preparing Properties for Eid Family Stays and Group Bookings"},
-    {"id": "summer-vacation-season", "month": "04", "region": "India / UAE", "event": "Summer Vacation Season Begins", "topic": "Pre-Arrival Digital Registration for Family Holiday Guests"},
-    {"id": "eid-al-adha-travel", "months_by_year": {"2027": "05", "2028": "05"}, "region": "UAE / Saudi Arabia", "event": "Eid al-Adha Holiday Travel", "topic": "Smooth Multi-Room Check-In and Digital Keys for Holiday Guests"},
-    {"id": "monsoon-weekend-getaways", "month": "07", "region": "India (Maharashtra)", "event": "Monsoon Weekend Getaways", "topic": "Keeping Housekeeping and Check-In in Sync on High-Turnover Weekends"},
-    {"id": "independence-day-weekend", "month": "08", "region": "India", "event": "Independence Day Long Weekend", "topic": "Zero-Wait Arrivals for Short-Break Travellers"},
-    {"id": "ganesh-chaturthi-travel", "months_by_year": {"2027": "09", "2028": "08"}, "region": "India (Maharashtra)", "event": "Ganesh Chaturthi Festive Travel", "topic": "Managing Festive Occupancy Spikes with Contactless Check-In"},
-    {"id": "saudi-national-day-tourism", "month": "09", "region": "Saudi Arabia", "event": "Saudi National Day & World Tourism Day", "topic": "Fast, Compliant Guest Registration for Domestic and International Visitors"},
-    {"id": "diwali-festive-stays", "month": "10", "region": "India", "event": "Navratri, Dussehra & Diwali Festive Getaways", "topic": "Zero-Queue Arrival Experience for Festive Stays"},
-    {"id": "wedding-winter-season", "month": "11", "region": "India", "event": "Wedding Season & Winter Tourism Kick-Off", "topic": "Checking In Large Wedding Groups Quickly with Pre-Arrival ID Capture"},
-    {"id": "year-end-holiday-peak", "month": "12", "region": "UAE / Global", "event": "UAE National Day & Year-End Holiday Peak", "topic": "Contactless Check-In and Digital Room Access for High Occupancy"}
+    {"id": "ganesh-chaturthi-pune", "city": "Pune", "country": "India", "name": "Ganeshotsav (Ganesh Chaturthi)", "months": [8, 9], "kind": "festival", "guestMix": "domestic leisure and returning families", "confirm": true},
+    {"id": "diwali-pune", "city": "Pune", "country": "India", "name": "Diwali season", "months": [10, 11], "kind": "festival", "guestMix": "domestic leisure, family travel and weddings", "confirm": true},
+    {"id": "sawai-gandharva-pune", "city": "Pune", "country": "India", "name": "Sawai Gandharva Bhimsen Mahotsav", "months": [12], "kind": "culture", "guestMix": "music audiences from across India", "confirm": true},
+    {"id": "dubai-shopping-festival", "city": "Dubai", "country": "UAE", "name": "Dubai Shopping Festival", "months": [12, 1], "kind": "tourism", "guestMix": "international leisure and regional visitors", "confirm": true},
+    {"id": "gitex-dubai", "city": "Dubai", "country": "UAE", "name": "GITEX Global", "months": [10], "kind": "business", "guestMix": "business and trade-show guests", "confirm": true},
+    {"id": "arabian-travel-market", "city": "Dubai", "country": "UAE", "name": "Arabian Travel Market", "months": [5], "kind": "business", "guestMix": "travel-industry delegates", "confirm": true},
+    {"id": "uae-national-day", "city": "Dubai", "country": "UAE", "name": "UAE National Day long weekend", "months": [12], "kind": "holiday", "guestMix": "regional staycations and residents", "confirm": true},
+    {"id": "riyadh-season", "city": "Riyadh", "country": "Saudi Arabia", "name": "Riyadh Season", "months": [10, 11, 12, 1, 2, 3], "kind": "tourism", "guestMix": "domestic and Gulf leisure visitors", "confirm": true},
+    {"id": "saudi-national-day", "city": "Riyadh", "country": "Saudi Arabia", "name": "Saudi National Day", "months": [9], "kind": "holiday", "guestMix": "domestic leisure and families", "confirm": true},
+    {"id": "saudi-founding-day", "city": "Riyadh", "country": "Saudi Arabia", "name": "Founding Day", "months": [2], "kind": "holiday", "guestMix": "domestic leisure and families", "confirm": true},
+    {"id": "ramadan-eid", "city": "Dubai", "country": "UAE", "name": "Ramadan and Eid", "months": [], "kind": "holiday", "guestMix": "regional family travel", "confirm": true, "_note": "Lunar calendar: set months manually each year, for example \"months\": [3]."}
   ]
 }
