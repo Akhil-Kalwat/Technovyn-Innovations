@@ -1,4 +1,4 @@
-<!-- User prompt for pipeline/generate_drafts.py blog drafts. Placeholders: {event}, {city}, {country}, {guest_mix}, {kind}, {month_name}. -->
+Focus the topic on calm front desk handover between shifts<!-- User prompt for pipeline/generate_drafts.py blog drafts. Placeholders: {event}, {city}, {country}, {guest_mix}, {kind}, {month_name}. -->
 Write a blog article for hotel teams about getting ready for this occasion.
 
 Occasion: {event}
