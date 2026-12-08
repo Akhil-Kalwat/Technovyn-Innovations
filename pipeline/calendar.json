@@ -1,0 +1,18 @@
+{
+  "_note": "Month-level festival & tourism calendar for India, UAE and Saudi Arabia. 'lead_months' = how many months ahead drafts are written. Lunar-calendar events use months_by_year; review and extend these yearly.",
+  "lead_months": 1,
+  "events": [
+    {"id": "republic-day-getaways", "month": "01", "region": "India", "event": "Republic Day Long Weekends & Winter Getaways", "topic": "Handling Long-Weekend Arrival Rushes Without Front-Desk Queues"},
+    {"id": "holi-spring-travel", "month": "03", "region": "India", "event": "Holi & Spring Travel Season", "topic": "Fast Group & Family Check-In During Peak Travel"},
+    {"id": "eid-al-fitr-travel", "months_by_year": {"2027": "03", "2028": "02"}, "region": "UAE / Saudi Arabia", "event": "Eid al-Fitr Holiday Travel", "topic": "Preparing Properties for Eid Family Stays and Group Bookings"},
+    {"id": "summer-vacation-season", "month": "04", "region": "India / UAE", "event": "Summer Vacation Season Begins", "topic": "Pre-Arrival Digital Registration for Family Holiday Guests"},
+    {"id": "eid-al-adha-travel", "months_by_year": {"2027": "05", "2028": "05"}, "region": "UAE / Saudi Arabia", "event": "Eid al-Adha Holiday Travel", "topic": "Smooth Multi-Room Check-In and Digital Keys for Holiday Guests"},
+    {"id": "monsoon-weekend-getaways", "month": "07", "region": "India (Maharashtra)", "event": "Monsoon Weekend Getaways", "topic": "Keeping Housekeeping and Check-In in Sync on High-Turnover Weekends"},
+    {"id": "independence-day-weekend", "month": "08", "region": "India", "event": "Independence Day Long Weekend", "topic": "Zero-Wait Arrivals for Short-Break Travellers"},
+    {"id": "ganesh-chaturthi-travel", "months_by_year": {"2027": "09", "2028": "08"}, "region": "India (Maharashtra)", "event": "Ganesh Chaturthi Festive Travel", "topic": "Managing Festive Occupancy Spikes with Contactless Check-In"},
+    {"id": "saudi-national-day-tourism", "month": "09", "region": "Saudi Arabia", "event": "Saudi National Day & World Tourism Day", "topic": "Fast, Compliant Guest Registration for Domestic and International Visitors"},
+    {"id": "diwali-festive-stays", "month": "10", "region": "India", "event": "Navratri, Dussehra & Diwali Festive Getaways", "topic": "Zero-Queue Arrival Experience for Festive Stays"},
+    {"id": "wedding-winter-season", "month": "11", "region": "India", "event": "Wedding Season & Winter Tourism Kick-Off", "topic": "Checking In Large Wedding Groups Quickly with Pre-Arrival ID Capture"},
+    {"id": "year-end-holiday-peak", "month": "12", "region": "UAE / Global", "event": "UAE National Day & Year-End Holiday Peak", "topic": "Contactless Check-In and Digital Room Access for High Occupancy"}
+  ]
+}

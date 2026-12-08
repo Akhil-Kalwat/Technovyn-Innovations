@@ -1,0 +1,240 @@
+{
+  "brand": {
+    "name": "Technovyn Innovations",
+    "legalEntity": "Cherryzenix Innovations Pvt. Ltd.",
+    "logo": "./assets/images/logo.svg",
+    "contactEmail": "sales@technovyninnovations.com",
+    "hours": "Mon - Sat: 9:30 AM - 6:30 PM IST",
+    "legalLine": "\u00a9 2026 Technovyn Innovations (Cherryzenix Innovations Pvt. Ltd.). All rights reserved.",
+    "puneMapUrl": "https://share.google/udNPSQUOAdXKFaHXZ"
+  },
+  "socials": {
+    "linkedin": "https://www.linkedin.com/company/technovyn-innovations/",
+    "instagram": "https://www.instagram.com/technovyn_innovations",
+    "twitter": "https://x.com/OpenWeaverInc",
+    "facebook": "https://www.facebook.com/OpenWeaver/"
+  },
+  "hero": {
+    "badge": "Next-Gen Hospitality & Smart Check-In",
+    "title": "Elevate Guest Arrivals with Intelligent Hospitality Tech",
+    "subtitle": "From contactless check-in and passport/ID scanning to cloud PMS and self-service kiosks\u2014engineered for speed, security, and unforgettable guest journeys.",
+    "primaryCta": {
+      "label": "Book a Live Demo",
+      "href": "./contact.html?type=demo"
+    },
+    "secondaryCta": {
+      "label": "Explore Products",
+      "href": "./products.html"
+    },
+    "floatingImage": {
+      "src": "./assets/images/hero-hospitality.svg",
+      "alt": "Technovyn Innovations Smart Hospitality Kiosk & Guest Experience"
+    }
+  },
+  "products": [
+    {
+      "id": "zyniq",
+      "name": "Zyniq",
+      "category": "Paperless Onboarding & Digital Registration",
+      "summary": "Fast digital guest registration and ID capture before or upon arrival with zero front-desk bottlenecks.",
+      "image": "./assets/images/product-zyniq.svg"
+    },
+    {
+      "id": "scan-inn",
+      "name": "Scan-Inn",
+      "category": "Smart Pre-Check-In & Document Verification",
+      "summary": "Seamless pre-arrival check-in flows and rapid document scanning with online/offline resilience.",
+      "image": "./assets/images/product-scan-inn.svg"
+    },
+    {
+      "id": "staflo",
+      "name": "Staflo",
+      "category": "Contactless Check-In & Swift Stay",
+      "summary": "Streamlined arrival and check-out workflows built for busy hotels and resorts.",
+      "image": "./assets/images/product-staflo.svg"
+    },
+    {
+      "id": "staymate-kiosk",
+      "name": "StayMate Kiosk",
+      "category": "Self-Service Hospitality Kiosk",
+      "summary": "Interactive lobby self-check-in and key issuance designed for modern hospitality spaces.",
+      "image": "./assets/images/product-staymate.svg"
+    },
+    {
+      "id": "optracker",
+      "name": "OpTracker",
+      "category": "Real-Time Operations & Task Tracking",
+      "summary": "Coordinate front desk, housekeeping, and maintenance teams with real-time operational visibility.",
+      "image": "./assets/images/product-optracker.svg"
+    },
+    {
+      "id": "passport-scanner",
+      "name": "Passport & ID Scanner",
+      "category": "Optical Identity & Document Capture",
+      "summary": "High-speed passport and ID scanning integrated smoothly with property management workflows.",
+      "image": "./assets/images/product-scanner.svg"
+    },
+    {
+      "id": "digital-lock",
+      "name": "Digital Lock Access",
+      "category": "Smart Room Key & Access Control",
+      "summary": "Secure room access and key provisioning synced with check-in status.",
+      "image": "./assets/images/product-lock.svg"
+    },
+    {
+      "id": "cloud-pms",
+      "name": "Cloud Hotel Management & Booking Engine",
+      "category": "PMS, Channel & Reservation Suite",
+      "summary": "Cloud-based hotel management software, booking engine, and PMS integrations for single and multi-property groups.",
+      "image": "./assets/images/product-pms.svg"
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Rajesh Kumar",
+      "quote": "Technovyn's platforms simplified our registration & check-in, boosting guest satisfaction wonderfully."
+    },
+    {
+      "author": "Anjali Sharma",
+      "quote": "Reliable document management with Scan-Inn helped us reduce paperwork hassle effectively."
+    },
+    {
+      "author": "Vikram Sethi",
+      "quote": "Staflo's contactless check-in enhanced safety and speed in our busy resort."
+    },
+    {
+      "author": "Pooja Mehta",
+      "quote": "API support from Technovyn ensured smooth integration with our existing PMS system."
+    },
+    {
+      "author": "Rohan Mehta",
+      "quote": "Excellent 24/7 help; quick resolutions kept our operations running flawlessly."
+    },
+    {
+      "author": "Ramya Sri",
+      "quote": "Custom software development matched our unique workflows, improving overall efficiency."
+    }
+  ],
+  "pages": [
+    {
+      "slug": "index.html",
+      "title": "Technovyn Innovations | Smart Hospitality & Check-In Solutions",
+      "nav": "Home",
+      "section": "home"
+    },
+    {
+      "slug": "products.html",
+      "title": "Products | Technovyn Innovations",
+      "nav": "Products",
+      "section": "products"
+    },
+    {
+      "slug": "services.html",
+      "title": "Services | Technovyn Innovations",
+      "nav": "Services",
+      "section": "services"
+    },
+    {
+      "slug": "reviews.html",
+      "title": "Reviews | Technovyn Innovations",
+      "nav": "Reviews",
+      "section": "reviews"
+    },
+    {
+      "slug": "blogs.html",
+      "title": "Blogs | Technovyn Innovations",
+      "nav": "Blogs",
+      "section": "blogs"
+    },
+    {
+      "slug": "careers.html",
+      "title": "Careers | Technovyn Innovations",
+      "nav": "Careers",
+      "section": "careers"
+    },
+    {
+      "slug": "contact.html",
+      "title": "Contact & Feedback | Technovyn Innovations",
+      "nav": "Contact",
+      "section": "contact"
+    },
+    {
+      "slug": "about.html",
+      "title": "About Us | Technovyn Innovations",
+      "nav": "About",
+      "section": "about"
+    },
+    {
+      "slug": "cloud-solutions.html",
+      "title": "Hospitality Cloud Solutions | Technovyn Innovations",
+      "nav": "Cloud",
+      "section": "cloud"
+    },
+    {
+      "slug": "pms-integration.html",
+      "title": "PMS Integration | Technovyn Innovations",
+      "nav": "PMS Sync",
+      "section": "pms"
+    },
+    {
+      "slug": "booking-engine.html",
+      "title": "Booking Engine & Reservation Software | Technovyn Innovations",
+      "nav": "Booking Engine",
+      "section": "booking"
+    },
+    {
+      "slug": "passport-scanner.html",
+      "title": "Passport & ID Scanning | Technovyn Innovations",
+      "nav": "ID Scanner",
+      "section": "scanner"
+    },
+    {
+      "slug": "contactless-checkin.html",
+      "title": "Contactless Check-In | Technovyn Innovations",
+      "nav": "Check-In",
+      "section": "checkin"
+    },
+    {
+      "slug": "self-service-kiosk.html",
+      "title": "Self-Service Kiosks | Technovyn Innovations",
+      "nav": "Kiosks",
+      "section": "kiosk"
+    },
+    {
+      "slug": "digital-room-key.html",
+      "title": "Digital Room Keys & Locks | Technovyn Innovations",
+      "nav": "Smart Locks",
+      "section": "locks"
+    },
+    {
+      "slug": "operations-tracker.html",
+      "title": "Operations & Housekeeping Tracker | Technovyn Innovations",
+      "nav": "OpTracker",
+      "section": "optracker"
+    },
+    {
+      "slug": "case-studies.html",
+      "title": "Case Studies & Client Stories | Technovyn Innovations",
+      "nav": "Case Studies",
+      "section": "cases"
+    },
+    {
+      "slug": "privacy-policy.html",
+      "title": "Privacy Policy | Technovyn Innovations",
+      "nav": "Privacy",
+      "section": "legal"
+    },
+    {
+      "slug": "terms-of-service.html",
+      "title": "Terms of Service | Technovyn Innovations",
+      "nav": "Terms",
+      "section": "legal"
+    },
+    {
+      "slug": "404.html",
+      "title": "Page Not Found | Technovyn Innovations",
+      "nav": "404",
+      "section": "404"
+    }
+  ]
+}
